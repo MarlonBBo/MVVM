@@ -13,6 +13,7 @@ export function CharacterComponent({ character }: { character: Character }) {
         <View style={styles.container}>
             <View style={styles.imageContainer}>
                 <Image 
+                    testID="character-image"
                     source={{ uri: character.image }} 
                     style={styles.image}
                     resizeMode="cover"
